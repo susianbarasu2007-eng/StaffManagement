@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Staff Management</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        a {
+            background: blue;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            margin: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Staff Management System</h1>
+
+    <h3>Welcome to Staff Management</h3>
+
+    <br>
+
+    <a href="{% url 'add_staff' %}">Add Staff</a>
+
+    <a href="{% url 'staff_list' %}">View Staff</a>
+
+</body>
+</html>
